@@ -61,6 +61,10 @@ mvn clean install
 
 ```
 
+Usage
+--------------
+Please see the [Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
+
 License
 ----
 
