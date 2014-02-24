@@ -6,24 +6,25 @@ DEVELOPER’S GUIDE
 Revision History  
 Release	Date  
 Initial Document	12/18/2012  
-Updated			02/24/2014
-[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-1-overview)
-[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-11--features)
-[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-12---system-requirements)
-[2 SETTING UP THE MIL SYMBOLOGY WEB APPLICATION](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-2-setting-up-the-mil-symbology-web-application)
-[2.1 WHAT'S INCLUDED IN THE MIL-SYMBOLOGY-RENDERER.WAR FILE](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-21--whats-included-in-the-mil-symbology-rendererwar-file)
-[2.2 DEPLOYING THE MIL SYMBOLOGY RENDERER SERVICE ON TOMCAT](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-22--deploying-the-mil-symbology-renderer-service-on-tomcat)
-[3 USING THE REST SERVICE FOR REQUESTING ICONS](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-3-using-the-rest-service-for-requesting-icons)
-[3.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-31--overview)
-[3.2 SINGLE COORDINATE ICON BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-32--single-coordinate-icon-based-symbology)
-[3.3 ADDITIONAL PARAMETERS FOR IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-33--additional-parameters-for-images)
-[3.4 ADDITIONAL PARAMETERS FOR KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-34---additional-parameters-for-kml)
-[3.5 GETTING EXTENT INFORMATION FOR SINGLE POINT IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-35--getting-extent-information-for-single-point-images)
-[4 USING THE REST SERVICE FOR GENERATING MULTIPOINT SYMBOLOGY KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-4-using-the-rest-service-for-generating-multipoint-symbology-kml)
-[4.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-41--overview)
-[4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-42--multiple-coordinate-kml-based-symbology)
-[4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-43--required-parameters-for-multipoint-symbology)
-[4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-44--additional-parameters-for-multipoint-symbology)
+Updated			02/24/2014  
+
+[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-1-overview)  
+[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-11--features)  
+[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-12---system-requirements)  
+[2 SETTING UP THE MIL SYMBOLOGY WEB APPLICATION](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-2-setting-up-the-mil-symbology-web-application)  
+[2.1 WHAT'S INCLUDED IN THE MIL-SYMBOLOGY-RENDERER.WAR FILE](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-21--whats-included-in-the-mil-symbology-rendererwar-file)  
+[2.2 DEPLOYING THE MIL SYMBOLOGY RENDERER SERVICE ON TOMCAT](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-22--deploying-the-mil-symbology-renderer-service-on-tomcat)  
+[3 USING THE REST SERVICE FOR REQUESTING ICONS](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-3-using-the-rest-service-for-requesting-icons)  
+[3.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-31--overview)  
+[3.2 SINGLE COORDINATE ICON BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-32--single-coordinate-icon-based-symbology)  
+[3.3 ADDITIONAL PARAMETERS FOR IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-33--additional-parameters-for-images)  
+[3.4 ADDITIONAL PARAMETERS FOR KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-34---additional-parameters-for-kml)  
+[3.5 GETTING EXTENT INFORMATION FOR SINGLE POINT IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-35--getting-extent-information-for-single-point-images)  
+[4 USING THE REST SERVICE FOR GENERATING MULTIPOINT SYMBOLOGY KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-4-using-the-rest-service-for-generating-multipoint-symbology-kml)  
+[4.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-41--overview)  
+[4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-42--multiple-coordinate-kml-based-symbology)  
+[4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-43--required-parameters-for-multipoint-symbology)  
+[4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-44--additional-parameters-for-multipoint-symbology)  
 
 # 1	OVERVIEW #
 
