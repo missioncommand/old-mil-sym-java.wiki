@@ -1,3 +1,5 @@
+[Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
+
 mil-sym-java
 =========
 mil-sym-java is a well worn set of java libraries that have been used in US Army Mission Command software for years.  In November 2013 Mission Command was given the approval to release and maintain these libraries as public open source. 
