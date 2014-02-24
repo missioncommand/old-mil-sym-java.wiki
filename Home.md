@@ -63,7 +63,8 @@ mvn clean install
 
 Usage
 --------------
-Please see the [Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
+Please see the [Developer's Guide Wiki page.](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
+Alternatively, download the Word Doc from the [documentation folder](https://github.com/missioncommand/mil-sym-java/tree/master/documentation)  
 
 License
 ----
