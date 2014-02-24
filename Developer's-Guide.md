@@ -8,6 +8,8 @@ Release	Date
 Initial Document	12/18/2012  
 Updated			02/24/2014
  
+[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-12---system-requirements)
+
 # 1	OVERVIEW #
 
 ## 1.1	FEATURES ##
