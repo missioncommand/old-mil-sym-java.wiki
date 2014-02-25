@@ -60,9 +60,9 @@ You can add modifiers via URL parameters.  When building the URL you must use th
     Sample URL for a KML request:
     http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---
     Sample URL for an image request:
-    http://[server]/mil-sym-service /renderer/image/SFGPUCDM---M---
+    http://[server]/mil-sym-service/renderer/image/SFGPUCDM---M---
     Sample URL with some modifiers as parameters:
-    http://[server]/mil-sym-service /renderer/image/SFGPUCDM---M---?V=35&T=TFOO&H=HFOO  
+    http://[server]/mil-sym-service/renderer/image/SFGPUCDM---M---?V=35&T=TFOO&H=HFOO  
 
 ## 3.3	ADDITIONAL PARAMETERS FOR IMAGES ####
 You can also adjust properties such as:  
@@ -138,8 +138,8 @@ Once the WAR file has been placed on the web server, using the multipoint render
 In the POST URL you specify if you’d like a rendering based on a 2D or 3D map followed by the symbol ID.
 Sample URL for a KML POST request:  
 
-    http://[server]/mil-sym-service /renderer/mp3d/GFFPAXS-------X (3d map)
-    http://[server]/mil-sym-service /renderer/mp2d/GFFPAXS-------X (2d map)  
+    http://[server]/mil-sym-service/renderer/mp3d/GFFPAXS-------X (3d map)
+    http://[server]/mil-sym-service/renderer/mp2d/GFFPAXS-------X (2d map)  
 
 The JavaScript code snippet below shows how parameters can be sent.  For more detail, look at “multipoints.html” in the WAR.  When building the parameter string, you must use the coded modifier names a described in the MIL-STD-2525 document (such as “T” or “T1”).  Modifiers “AM”, “AN” & “X” take values as an array.  Other Mil-Std modifier values can be set as strings.  
 
