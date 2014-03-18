@@ -1,5 +1,10 @@
 [Web Service Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
 
+[Multipoint Sample](http://mil-sym-service.spinelli.cloudbees.net/multiPoints.html)  
+
+[Singlepoint Sample](http://mil-sym-service.spinelli.cloudbees.net/singlePoints.html)  
+Note: Cloudbees apparently doesn't have Arial installed so the modifiers are not rendering with the default font.
+
 mil-sym-java
 =========
 mil-sym-java is a well worn set of java libraries that have been used in US Army Mission Command software for years.  In November 2013 Mission Command was given the approval to release and maintain these libraries as public open source. 
