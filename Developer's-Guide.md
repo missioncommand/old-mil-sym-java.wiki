@@ -25,6 +25,7 @@ Updated			02/24/2014
 [4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-42--multiple-coordinate-kml-based-symbology)  
 [4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-43--required-parameters-for-multipoint-symbology)  
 [4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-44--additional-parameters-for-multipoint-symbology)  
+[5 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/_preview#5-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
@@ -179,3 +180,43 @@ symStd = a Mil-Std symbology enumeration: 0 for 2525Bch2, 1 for 2525C.
 ## 4.4	ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY ####
 ###4.4.1	LINECOLOR / FILLCOLOR (FOR 3D & 2D)  
 lineColor and fillColor = are used to override the default affiliation colors. Example: “lineColor=0xFF0000”  
+
+#5 Using the Rendering Libraries in an Application
+You can reference "mil-sym-renderer-jar-with-dependencies.jar" to get all the classes in one jar file or you can reference them individually:  
+JavaRendererUtils-#.#.#.jar  
+JavaLineArray-#.#.#.jar  
+JavaRendererServer-#.#.#.jar  
+JavaRenderer-#.#.#.jar  
+RendererPluginInterface-#.#.#.jar  
+mil-sym-renderer.jar  
+
+A code sample is available [here](https://github.com/missioncommand/mil-sym-java/tree/master/samples).
+
+##5.1 Configuration
+[ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
+
+You can set them as follows:  
+    RendererSettings.getInstance().setSymbologyStandard(RendererSettings.Symbology_2525C);  
+    RendererSettings.getInstance().setTextOutlineWidth(1);  
+
+##5.2 Rendering Single Point Images
+Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L211) and [DrawTG()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L265) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+
+    SECRenderer sr = sec.web.renderer.SECRenderer.getInstance();  
+    String symbolID = "SFGP-----------";
+    Map<String,String> params = new HashMap<String, String>();  
+    params.put(ModifiersUnits.T_UNIQUE_DESIGNATION_1, "T modifier");  
+    //If Tactical Graphic
+    //params.put(ModifiersTG.T_UNIQUE_DESIGNATION_1, "T modifier");  
+    params.put(MilStdAttributes.PixelSize,"50");  
+    PNGInfo pi = sr.getMilStdSymbolImage(symolID, params);  
+    
+
+Once you have a [PNGInfo](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/utilities/PNGInfo.java) object, you can get the BufferedImage object, save the image to a file, get a squared version of the image (good for icons or tree nodes) and get the point of the image that should be the anchor when placing it on a map.
+
+Other objects of interest are [MilStdAttributes](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/MilStdAttributes.java), [ModifiersUnits](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), [ModifiersTG](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), and [SECRenderer](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/SECRenderer.java).  
+
+
+##5.3 Rendering Multi Point Symbols
+Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+
