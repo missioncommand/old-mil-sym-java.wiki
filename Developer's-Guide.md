@@ -25,7 +25,7 @@ Updated			02/24/2014
 [4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-42--multiple-coordinate-kml-based-symbology)  
 [4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-43--required-parameters-for-multipoint-symbology)  
 [4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-44--additional-parameters-for-multipoint-symbology)  
-[5 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/_preview#5-using-the-rendering-libraries-in-an-application)  
+[5 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
