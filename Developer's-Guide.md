@@ -93,6 +93,9 @@ Typically you would center an image on the related map point.  However, not all 
 ###3.3.6	SYMBOLOGY STANDARD  
 
 symStd= “2525B” or “2525C”.  This parameter (symbology standard) determines which rendering standard to use.  “2525B” represents 2525Bch2 with USAS 13-14.  “2525C” represents 2525C with USAS 13-14.  
+  
+###3.3.7	ICON 
+ICON=true, will result in a symbol that is stripped of display & text modifiers so that you get just the core symbol.  This is useful for use as tree-node icons.  If you had all the detail, the symbols would be so small it would be hard for the user to determine what symbol they're looking at.  Best used with ["keepunitratio"](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#334----keepunitratio) set to false.  That will be the default behavior in the release following v0.0.33.
 
 ##3.4	ADDITIONAL PARAMETERS FOR KML  
 When requesting KML instead of a PNG icon some additional parameters are required to create valid KML. These have no effect the how the symbol looks.  An example of a simple URL to request a KML representation is below  
