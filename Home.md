@@ -1,8 +1,11 @@
+[Google Group Discussion Forum](https://groups.google.com/forum/#!forum/mission-command-milstd-renderer)
+
 [Web Service Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
 
 [Multipoint Sample](http://mil-sym-service.spinelli.cloudbees.net/multiPoints.html)  
 
 [Singlepoint Sample](http://mil-sym-service.spinelli.cloudbees.net/singlePoints.html)  
+  
 Note: Cloudbees apparently doesn't have Arial installed so the modifiers are not rendering with the default font.
 
 mil-sym-java
