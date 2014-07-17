@@ -224,3 +224,37 @@ Other objects of interest are [MilStdAttributes](https://github.com/missioncomma
 ##5.3 Rendering Multi Point Symbols
 Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
+##5.4	THE SYMBOL DEFINITION TABLE
+The [SymbolDefTable object](https://github.com/missioncommand/mil-sym-js/blob/master/web/js/src/armyc2/c2sd/renderer/utilities/SymbolDefTable.js) will provide information about the tactical & METOC graphics that can be drawn.  (Appendix B in the MilStd 2525)
+ 
+###5.4.1	HASSYMBOLDEF
+armyc2.c2sd.renderer.utilities.SymbolDefTable.getInsatnce().getSymbolDef(symbolID, symStd)
+This function takes the following parameters:
+symbolID – a basic 15 character symbol ID code stripped of affiliation, status & modifiers.  
+symStd – 0 or 1 depending if you want a definition based on 2525B or 2525C.
+Returns true if a symbol definition exists for the passed basic symbolID and symbology standard.  
+
+###5.4.2	GETSYMBOLDEF
+armyc2.c2sd.renderer.utilities.SymbolDefTable.getInsatnce().getSymbolDef(symbolID, symStd)  
+
+####5.4.2.1	PARAMETERS
+This function takes the following parameters:
+symbolID – a basic 15 character symbol ID code stripped of affiliation, status & modifiers.
+symStd – 0 or 1 depending if you want a definition based on 2525B or 2525C.  
+
+####5.4.2.2	RETURN OBJECT
+This function will return a SymbolDef object with the following properties:  
+####5.4.2.2.1	SYMBOLID
+symbolID – a basic 15 character symbol ID code stripped of affiliation, status & modifiers.  
+
+#####5.4.2.2.2	MINPOINTS
+minPoints – the minimum # of points the symbol can have.  
+
+#####5.4.2.2.3	MAXPOINTS
+maxPoints – the max # of points the symbol can have.  Assume any value over 100 means infinite.  
+
+#####5.4.2.2.4	MODIFIERS
+modifiers – a string like “T.T1.W.” which shows which modifiers the symbol can have.  
+
+#####5.4.2.2.5	DRAWCATEGORY
+drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in SymbolDef.java.  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
