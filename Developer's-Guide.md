@@ -25,8 +25,9 @@ Updated			03/19/2014  - Added Section 5, Render library usage in an application.
 [4.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-41--overview)  
 [4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-42--multiple-coordinate-kml-based-symbology)  
 [4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-43--required-parameters-for-multipoint-symbology)  
-[4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-44--additional-parameters-for-multipoint-symbology)  
-[5 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-using-the-rendering-libraries-in-an-application)  
+[4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki-44--additional-parameters-for-multipoint-symbology) 
+[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
+[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
@@ -185,7 +186,25 @@ symStd = a Mil-Std symbology enumeration: 0 for 2525Bch2, 1 for 2525C.
 ###4.4.1	LINECOLOR / FILLCOLOR (FOR 3D & 2D)  
 lineColor and fillColor = are used to override the default affiliation colors. Example: “lineColor=0xFF0000”  
 
-#5 Using the Rendering Libraries in an Application
+#5 Running the Web Service as a local desktop service
+The local service mirrors the behavior of the web service.  But instead of calling "http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---", you'd call "http://127.0.0.1:6789/mil-sym-service/renderer/image/SFGPUCDM---M---".
+
+## 5.1 Starting the local service.  
+The local service can be started with the following command:  
+ "java -cp [jar location] sec.web.renderer.portable.PortableWrapper [args]"
+It can also be started using the included JNLP file.  
+## 5.2 Arguments  
+        -?              print the help message.  
+        -spon           starts the single point service. (default true)  
+        -spport         desired port for the single point service. (default 6789)  
+        -spbacklog      desired backlog for the single point service.  (default0, lets system decide)  
+        -spon           starts the multi point service. (default true)  
+        -mpport         desired port for the multi point service. (default 6790)  
+        -mpbacklog      desired backlog for the single point service.  (default0, lets system decide)  
+
+Usage like: java -cp [jar location] sec.web.renderer.portable.PortableWrapper -spport:#### -spbacklog:### -mpport:#### -mpbacklog:###  
+
+#6 Using the Rendering Libraries in an Application
 You can reference "mil-sym-renderer-jar-with-dependencies.jar" to get all the classes in one jar file or you can reference them individually:  
 JavaRendererUtils-#.#.#.jar  
 JavaLineArray-#.#.#.jar  
@@ -196,14 +215,14 @@ mil-sym-renderer.jar
 
 A code sample is available [here](https://github.com/missioncommand/mil-sym-java/tree/master/samples).
 
-##5.1 Configuration
+##6.1 Configuration
 [ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
 
 You can set them as follows:  
     RendererSettings.getInstance().setSymbologyStandard(RendererSettings.Symbology_2525C);  
     RendererSettings.getInstance().setTextOutlineWidth(1);  
 
-##5.2 Rendering Single Point Images
+##6.2 Rendering Single Point Images
 Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L211) and [DrawTG()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L265) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
     SECRenderer sr = sec.web.renderer.SECRenderer.getInstance();  
@@ -221,40 +240,40 @@ Once you have a [PNGInfo](https://github.com/missioncommand/mil-sym-java/blob/ma
 Other objects of interest are [MilStdAttributes](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/MilStdAttributes.java), [ModifiersUnits](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), [ModifiersTG](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), and [SECRenderer](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/SECRenderer.java).  
 
 
-##5.3 Rendering Multi Point Symbols
+##6.3 Rendering Multi Point Symbols
 Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
-##5.4	THE SYMBOL DEFINITION TABLE
+##6.4	THE SYMBOL DEFINITION TABLE
 The [SymbolDefTable object](https://github.com/missioncommand/mil-sym-js/blob/master/web/js/src/armyc2/c2sd/renderer/utilities/SymbolDefTable.js) will provide information about the tactical & METOC graphics that can be drawn.  (Appendix B in the MilStd 2525)
  
-###5.4.1	HASSYMBOLDEF
+###6.4.1	HASSYMBOLDEF
 armyc2.c2sd.renderer.utilities.SymbolDefTable.getInsatnce().getSymbolDef(symbolID, symStd)
 This function takes the following parameters:
 symbolID – a basic 15 character symbol ID code stripped of affiliation, status & modifiers.  
 symStd – 0 or 1 depending if you want a definition based on 2525B or 2525C.
 Returns true if a symbol definition exists for the passed basic symbolID and symbology standard.  
 
-###5.4.2	GETSYMBOLDEF
+###6.4.2	GETSYMBOLDEF
 armyc2.c2sd.renderer.utilities.SymbolDefTable.getInsatnce().getSymbolDef(symbolID, symStd)  
 
-####5.4.2.1	PARAMETERS
+####6.4.2.1	PARAMETERS
 This function takes the following parameters:
 symbolID – a basic 15 character symbol ID code stripped of affiliation, status & modifiers.
 symStd – 0 or 1 depending if you want a definition based on 2525B or 2525C.  
 
-####5.4.2.2	RETURN OBJECT
+####6.4.2.2	RETURN OBJECT
 This function will return a SymbolDef object with the following properties:  
-####5.4.2.2.1	SYMBOLID
+####6.4.2.2.1	SYMBOLID
 symbolID – a basic 15 character symbol ID code stripped of affiliation, status & modifiers.  
 
-#####5.4.2.2.2	MINPOINTS
+#####6.4.2.2.2	MINPOINTS
 minPoints – the minimum # of points the symbol can have.  
 
-#####5.4.2.2.3	MAXPOINTS
+#####6.4.2.2.3	MAXPOINTS
 maxPoints – the max # of points the symbol can have.  Assume any value over 100 means infinite.  
 
-#####5.4.2.2.4	MODIFIERS
+#####6.4.2.2.4	MODIFIERS
 modifiers – a string like “T.T1.W.” which shows which modifiers the symbol can have.  
 
-#####5.4.2.2.5	DRAWCATEGORY
+#####6.4.2.2.5	DRAWCATEGORY
 drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in SymbolDef.java.  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
