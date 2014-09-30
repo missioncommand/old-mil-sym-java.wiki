@@ -194,6 +194,7 @@ The local service can be started with the following command:
  "java -cp [jar location] sec.web.renderer.portable.PortableWrapper [args]"
 It can also be started using the included JNLP file.  
 ## 5.2 Arguments  
+
         -?              print the help message.  
         -spon           starts the single point service. (default true)  
         -spport         desired port for the single point service. (default 6789)  
@@ -202,7 +203,9 @@ It can also be started using the included JNLP file.
         -mpport         desired port for the multi point service. (default 6790)  
         -mpbacklog      desired backlog for the single point service.  (default0, lets system decide)  
 
-Usage like: java -cp [jar location] sec.web.renderer.portable.PortableWrapper -spport:#### -spbacklog:### -mpport:#### -mpbacklog:###  
+Usage like: java -cp [location of jar files] sec.web.renderer.portable.PortableWrapper -spport:#### -spbacklog:### -mpport:#### -mpbacklog:###  
+
+Or, if launching using the JNLP file, these values can be configured from within that file.  
 
 #6 Using the Rendering Libraries in an Application
 You can reference "mil-sym-renderer-jar-with-dependencies.jar" to get all the classes in one jar file or you can reference them individually:  
