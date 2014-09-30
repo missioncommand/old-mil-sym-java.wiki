@@ -191,7 +191,7 @@ The local service mirrors the behavior of the web service.  But instead of calli
 
 ## 5.1 Starting the local service.  
 The local service can be started with the following command:  
- "java -cp [jar location] sec.web.renderer.portable.PortableWrapper [args]"
+ "java -cp [location of jar files] sec.web.renderer.portable.PortableWrapper [args]"
 It can also be started using the included JNLP file.  
 ## 5.2 Arguments  
 
