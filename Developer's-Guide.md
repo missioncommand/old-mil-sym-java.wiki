@@ -176,7 +176,7 @@ pixelWidth & pixelHeight = represents the width & height in pixels of the visibl
 ###4.3.8	BOUNDING BOX (FOR 3D & 2D)  
 bbox = the viewable area of the map.  Passed in the format of a string "lowerLeftX,lowerLeftY,upperRightX,upperRightY." example: "-50.4,23.6,-42.2,24.2"  
 ###4.3.9	MODIFIERS (FOR 3D & 2D)  
-modifiers = a JSON string representing all the possible symbol modifiers represented in the MIL-STD-2525C.  Format of the string will be {"modifiers": {"attributeName":"value"[,"attributeNameN":"valueN"]...}}.  The quotes are literal in the above notation.  Example: {"modifiers": {"C":"4","Z":"300","AN":[100,200]}}  
+modifiers = a JSON string representing all the possible symbol modifiers represented in the MIL-STD-2525C.  Format of the string will be {"attributeName":"value"[,"attributeNameN":"valueN"]...}.  The quotes are literal in the above notation.  Example: {"C":"4","Z":"300","AN":[100,200]} 
 ###4.3.10	FORMAT (FOR 3D & 2D)  
 format = an enumeration: 0 for KML, 1 for JSON.  
 ###4.3.11	SYMBOLOGY STANDARD (FOR 3D & 2D)  
