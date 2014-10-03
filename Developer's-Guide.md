@@ -283,4 +283,4 @@ maxPoints – the max # of points the symbol can have.  Assume any value over 10
 modifiers – a string like “T.T1.W.” which shows which modifiers the symbol can have.  
 
 #####6.4.2.2.5	DRAWCATEGORY
-drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in SymbolDef.java.  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
+drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in [SymbolDef.java](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/SymbolDef.java#L34).  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
