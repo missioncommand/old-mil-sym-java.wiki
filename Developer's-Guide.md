@@ -203,7 +203,7 @@ It can also be started using the included JNLP file.
         -spon           starts the single point service. (default true)  
         -spport         desired port for the single point service. (default 6789)  
         -spbacklog      desired backlog for the single point service.  (default0, lets system decide)  
-        -spon           starts the multi point service. (default true)  
+        -mpon           starts the multi point service. (default true)  
         -mpport         desired port for the multi point service. (default 6790)  
         -mpbacklog      desired backlog for the single point service.  (default0, lets system decide)  
 
