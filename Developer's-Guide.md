@@ -150,7 +150,7 @@ Sample URL for a KML POST request:
 The JavaScript code snippet below shows how parameters can be sent.  For more detail, look at “multipoints.html” in the WAR.  When building the parameter string, you must use the coded modifier names a described in the MIL-STD-2525 document (such as “T” or “T1”).  Modifiers “AM”, “AN” & “X” take values as an array.  Other Mil-Std modifier values can be set as strings.  
 
     var url = “renderer/mp3d/GFFPAXS-------X”;
-    var params = “ID=ID&NAME=Name&DESCRIPTION=Description &CONTROLPOINTS=66.26700036208742,30.62755038706961&ALTITUDEMODE=clampToGround&SCALE=50000&BBOX=66.25,30.627,66.27,30.63&MODIFIERS={\"modifiers\":{\"AM\":[3000,10000],\"AN\":[315,45],\"X\":[0]}}&FORMAT=0&SYMSTD=0”;
+    var params = “ID=ID&NAME=Name&DESCRIPTION=Description&CONTROLPOINTS=66.26700036208742,30.62755038706961&ALTITUDEMODE=clampToGround&SCALE=50000&BBOX=66.25,30.627,66.27,30.63&MODIFIERS={\"AM\":[3000,10000],\"AN\":[315,45],\"X\":[0]}&FORMAT=0&SYMSTD=0”;
     
     http.open("POST",url,true);
     http.setRequestHeader("Content-type","application/x-www-form-urlencoded; charset=UTF-8,");
