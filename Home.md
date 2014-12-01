@@ -2,11 +2,11 @@
 
 [Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
 
-[Multipoint Sample](http://mil-sym-service.spinelli.cloudbees.net/multiPoints.html)  
+[Multipoint Sample](http://mil-sym-service.spinelli.cloudbees.net/multiPoints.html)  -service discontinued  
 
-[Singlepoint Sample](http://mil-sym-service.spinelli.cloudbees.net/singlePoints.html)  
+[Singlepoint Sample](http://mil-sym-service.spinelli.cloudbees.net/singlePoints.html)  -service discontinued  
   
-Note: Cloudbees apparently doesn't have Arial installed so the modifiers are not rendering with the default font.
+
 
 mil-sym-java
 =========
