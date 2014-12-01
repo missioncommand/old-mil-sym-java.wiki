@@ -51,7 +51,10 @@ The Mil-symbology-service.war  file contains:
 
 ## 2.2	DEPLOYING THE MIL SYMBOLOGY RENDERER SERVICE ON TOMCAT ####
 Place the mil-sym-service.war file  into the webapps directory of your Tomcat web application server. When Tomcat runs, it will decompress the war file and a mil-sym-service directory with the source code will appear.   At this point no further configuration is required and the REST web service can be used.
-There is no known limitation to only use Tomcat and any Java servlet container should be able to run the WAR file, but this is currently only tested in Tomcat configurations  
+There is no known limitation to only use Tomcat and any Java servlet container should be able to run the WAR file, but this is currently only tested in Tomcat configurations.  
+
+To set the default rendering standard, update the symStd value in the prop.properties file which is located inside the war file at: "WEB-INF/classes/properties/prop.properties"  
+
 # 3	USING THE REST SERVICE FOR REQUESTING ICONS ###
 ## 3.1	OVERVIEW ####
 The REST web service provided as part of the WAR file supports generation of PNG formatted image icons as well as KML representations of single coordinate MIL-STD-2525 symbols.  
@@ -199,7 +202,8 @@ It can also be started using the included JNLP file.
 
 ## 5.2 Arguments  
 
-        -?              print the help message.  
+        -?              print the help message.
+        -symstd         specifies which symbology standard to assume. (default "2525B")  
         -spon           starts the single point service. (default true)  
         -spport         desired port for the single point service. (default 6789)  
         -spbacklog      desired backlog for the single point service.  (default0, lets system decide)  
@@ -207,7 +211,7 @@ It can also be started using the included JNLP file.
         -mpport         desired port for the multi point service. (default 6790)  
         -mpbacklog      desired backlog for the single point service.  (default0, lets system decide)  
 
-Usage like: java -cp [location of jar files] sec.web.renderer.portable.PortableWrapper -spport:#### -spbacklog:### -mpport:#### -mpbacklog:###  
+Usage like: java -cp [location of jar files] sec.web.renderer.portable.PortableWrapper -spport:#### -spbacklog:### -mpport:#### -mpbacklog:### -symstd:2525C  
 
 Or, if launching using the JNLP file, these values can be configured from within that file.  
 
