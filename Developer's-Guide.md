@@ -182,7 +182,7 @@ bbox = the viewable area of the map.  Passed in the format of a string "lowerLef
 ###4.3.9	MODIFIERS (FOR 3D & 2D)  
 modifiers = a JSON string representing all the possible symbol modifiers represented in the MIL-STD-2525C.  Format of the string will be {"attributeName":"value"[,"attributeNameN":"valueN"]...}.  The quotes are literal in the above notation.  Example: {"C":"4","Z":"300","AN":[100,200]} 
 ###4.3.10	FORMAT (FOR 3D & 2D)  
-format = an enumeration: 0 for KML, 1 for JSON.  
+format = an enumeration: 0 for KML, 1 for JSON, 2 for GeoJSON.  
 ###4.3.11	SYMBOLOGY STANDARD (FOR 3D & 2D)  
 symStd = a Mil-Std symbology enumeration: 0 for 2525Bch2, 1 for 2525C.  
 ## 4.4	ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY ####
