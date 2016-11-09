@@ -76,8 +76,8 @@ You can also adjust properties such as:
  “Size = 35”, (default size 35) size of the core symbol (not modifiers) will fit within a 35x35 pixel space.  
 ###3.3.2	ALPHA  
 alpha=0-255, 0 is completely transparent, 255 is totally visible. 
-###3.3.3	LINECOLOR / FILLCOLOR  
-lineColor and fillColor, if you want to override the default affiliation colors, do something like: “linecolor=0xFF0000”  
+###3.3.3	LINECOLOR / FILLCOLOR / ICONCOLOR  
+lineColor, fillColor and iconColor, if you want to override the default affiliation colors, do something like: “linecolor=0xFF0000”  
 ###3.3.4	KEEPUNITRATIO  
 keepUnitRatio=true, (defaults true)  If true, the symbols will have proper proportions in relation to each other (see chart below).  Hostile airspace, with a size of 35, will end up being  25.667 wide by  30.333 high, hostile unit will be 33.6x33.6 ((35/1.5)*1.44).  If false, image will fill the pixel space as much as it can without distorting the shape.  
 ###3.3.5	META  
