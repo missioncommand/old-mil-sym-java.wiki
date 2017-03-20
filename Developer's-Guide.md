@@ -36,10 +36,10 @@ The Mil Symbology Renderer is both a developer’s toolkit as well as a ready to
 •	Use as a REST web service  
 •	Single Point rendering as PNG  
 •	Multi Point rendering as KML  
-##1.2	SYSTEM REQUIREMENTS
-###1.2.1	WEB CLIENT REQUIREMENTS  
+## 1.2	SYSTEM REQUIREMENTS
+### 1.2.1	WEB CLIENT REQUIREMENTS  
 •	Modern browser  
-###1.2.2	SERVER REQUIREMENTS  
+### 1.2.2	SERVER REQUIREMENTS  
 •	Java JRE or JDK 1.6 update 23 or newer  
 •	Web server that supports Java Servlets and WAR file deployment  
 
@@ -72,15 +72,15 @@ You can add modifiers via URL parameters.  When building the URL you must use th
 
 ## 3.3	ADDITIONAL PARAMETERS FOR IMAGES ####
 You can also adjust properties such as:  
-###3.3.1	SIZE  
+### 3.3.1	SIZE  
  “Size = 35”, (default size 35) size of the core symbol (not modifiers) will fit within a 35x35 pixel space.  
-###3.3.2	ALPHA  
+### 3.3.2	ALPHA  
 alpha=0-255, 0 is completely transparent, 255 is totally visible. 
-###3.3.3	LINECOLOR / FILLCOLOR / ICONCOLOR  
+### 3.3.3	LINECOLOR / FILLCOLOR / ICONCOLOR  
 lineColor, fillColor and iconColor, if you want to override the default affiliation colors, do something like: “linecolor=0xFF0000”  
-###3.3.4	KEEPUNITRATIO  
+### 3.3.4	KEEPUNITRATIO  
 keepUnitRatio=true, (defaults true)  If true, the symbols will have proper proportions in relation to each other (see chart below).  Hostile airspace, with a size of 35, will end up being  25.667 wide by  30.333 high, hostile unit will be 33.6x33.6 ((35/1.5)*1.44).  If false, image will fill the pixel space as much as it can without distorting the shape.  
-###3.3.5	META  
+### 3.3.5	META  
 meta=true, (default is false) adds 4-6ms to image creation but embeds position info into the PNG.
 If you can pull this information out of the header, it will look like this:  
 
@@ -94,14 +94,14 @@ If you can pull this information out of the header, it will look like this:
 
 Typically you would center an image on the related map point.  However, not all graphics center on the center of the image.  Check Point would center on the bottom middle of the image.  This is where the information provided in the header of the PNG becomes useful.  You know what point of the image should be centered on the location.  The “bounds” value shows the bounding rectangle of the symbol (minus any modifiers) in the image which is potentially useful for hit testing.  Also, modifiers can change the center of the image.  
 
-###3.3.6	SYMBOLOGY STANDARD  
+### 3.3.6	SYMBOLOGY STANDARD  
 
 symStd= “2525B” or “2525C”.  This parameter (symbology standard) determines which rendering standard to use.  “2525B” represents 2525Bch2 with USAS 13-14.  “2525C” represents 2525C with USAS 13-14.  
   
-###3.3.7	ICON 
+### 3.3.7	ICON 
 ICON=true, will result in a symbol that is stripped of display & text modifiers so that you get just the core symbol.  This is useful for use as tree-node icons.  If you had all the detail, the symbols would be so small it would be hard for the user to determine what symbol they're looking at.  
 
-##3.4	ADDITIONAL PARAMETERS FOR KML  
+## 3.4	ADDITIONAL PARAMETERS FOR KML  
 When requesting KML instead of a PNG icon some additional parameters are required to create valid KML. These have no effect the how the symbol looks.  An example of a simple URL to request a KML representation is below  
 
     http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---?id=1234&name=myKML&lon=44.5&lat=33.5&alt=1000  
@@ -109,16 +109,16 @@ When requesting KML instead of a PNG icon some additional parameters are require
 Additional parameters for the MIL-STD-2525 symbol modifiers can be added to further adjust the visual representation of the symbol.  
 
 
-###3.4.1	ID  
+### 3.4.1	ID  
 Id = unique ID for the symbol.  This will populate the id parameter of the placemark node in the KML.  
-###3.4.2	NAME  
+### 3.4.2	NAME  
 Name = a name for the symbol.  This will populate the name node of the KML.  
-###3.4.3	LONGITUDE  
+### 3.4.3	LONGITUDE  
 Lon = longitude in degrees decimal format (33.477543).  This will be used in the geometry section of the placemark of the KML.  
 ###3.4.4	LATITUDE  
 Lat = latitude in degrees decimal format (53.41943).    This will be used in the geometry section of the placemark of the KML.  
 
-###3.4.5	ALTITUDE  
+### 3.4.5	ALTITUDE  
 Alt = altitude as an integer representing meters (5000).  This will be used in the geometry section of the placemark of the KML.  
 ## 3.5	GETTING EXTENT INFORMATION FOR SINGLE POINT IMAGES ####
 It is possible to query the web service to get extents of the single point image via a POST request.  You can look at the function batchInfoTest() in singlePoints.html inside the war for more detail but below is a code snippet.  
