@@ -170,7 +170,7 @@ name = a string used to display to the user as the name of the graphic being cre
 ### 4.3.3	DESCRIPTION (FOR 3D & 2D)  
 description =  a brief description about the graphic being made and what it represents.  
 ### 4.3.4	CONTROL POINTS (FOR 3D & 2D)  
-controlPoints = the vertices of the graphics that make up the graphic.  They are passed in the format of a string, using decimal degrees separating lat and lon by a comma, separating coordinates by a space.  The following format shall be used "x1,y1[,z1] [xn,yn[,zn]]...".
+controlPoints = the vertices of the graphics that make up the graphic.  They are passed in the format of a string, using decimal degrees separating lat and lon by a comma, separating coordinates by a space.  The following format shall be used "x1,y1[,z1] [xn,yn[,zn]]...".  
 ###4.3.5	ALTITUDE MODE (FOR 3D)  
 altitudeMode = indicates whether the symbol should interpret altitudes as above sea level or above ground level. Options are "clampToGround", "relativeToGround" (from surface of earth), "absolute" (sea level), "relativeToSeaFloor" (from the bottom of major bodies of water).  
 ### 4.3.6	SCALE (FOR 3D)  
