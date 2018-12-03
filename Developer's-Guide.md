@@ -9,23 +9,23 @@ Initial Document	12/18/2012
 Updated			02/24/2014  
 Updated			03/19/2014  - Added Section 5, Render library usage in an application.
 
-[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-1-overview)  
-[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-11--features)  
-[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-12---system-requirements)  
-[2 SETTING UP THE MIL SYMBOLOGY WEB APPLICATION](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-2-setting-up-the-mil-symbology-web-application)  
-[2.1 WHAT'S INCLUDED IN THE MIL-SYMBOLOGY-RENDERER.WAR FILE](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-21--whats-included-in-the-mil-symbology-rendererwar-file)  
-[2.2 DEPLOYING THE MIL SYMBOLOGY RENDERER SERVICE ON TOMCAT](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-22--deploying-the-mil-symbology-renderer-service-on-tomcat)  
-[3 USING THE REST SERVICE FOR REQUESTING ICONS](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-3-using-the-rest-service-for-requesting-icons)  
-[3.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-31--overview)  
-[3.2 SINGLE COORDINATE ICON BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-32--single-coordinate-icon-based-symbology)  
-[3.3 ADDITIONAL PARAMETERS FOR IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-33--additional-parameters-for-images)  
-[3.4 ADDITIONAL PARAMETERS FOR KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-34---additional-parameters-for-kml)  
-[3.5 GETTING EXTENT INFORMATION FOR SINGLE POINT IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-35--getting-extent-information-for-single-point-images)  
-[4 USING THE REST SERVICE FOR GENERATING MULTIPOINT SYMBOLOGY KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-4-using-the-rest-service-for-generating-multipoint-symbology-kml)  
-[4.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-41--overview)  
-[4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-42--multiple-coordinate-kml-based-symbology)  
-[4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#wiki-43--required-parameters-for-multipoint-symbology)  
-[4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#44--additional-parameters-for-multipoint-symbology)  
+[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#1overview)  
+[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#11features)  
+[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#12system-requirements)  
+[2 SETTING UP THE MIL SYMBOLOGY WEB APPLICATION](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#2setting-up-the-mil-symbology-web-application)  
+[2.1 WHAT'S INCLUDED IN THE MIL-SYMBOLOGY-RENDERER.WAR FILE](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#21whats-included-in-the-mil-symbology-rendererwar-file)  
+[2.2 DEPLOYING THE MIL SYMBOLOGY RENDERER SERVICE ON TOMCAT](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#22deploying-the-mil-symbology-renderer-service-on-tomcat)  
+[3 USING THE REST SERVICE FOR REQUESTING ICONS](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#3using-the-rest-service-for-requesting-icons)  
+[3.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#31overview)  
+[3.2 SINGLE COORDINATE ICON BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#32single-coordinate-icon-based-symbology)  
+[3.3 ADDITIONAL PARAMETERS FOR IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#33additional-parameters-for-images)  
+[3.4 ADDITIONAL PARAMETERS FOR KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#34additional-parameters-for-kml)  
+[3.5 GETTING EXTENT INFORMATION FOR SINGLE POINT IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#35getting-extent-information-for-single-point-images)  
+[4 USING THE REST SERVICE FOR GENERATING MULTIPOINT SYMBOLOGY KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#4using-the-rest-service-for-generating-multipoint-symbology-kml)  
+[4.1 OVERVIEW](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#41overview)  
+[4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#42multiple-coordinate-kml-based-symbology)  
+[4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#43required-parameters-for-multipoint-symbology)  
+[4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#44additional-parameters-for-multipoint-symbology)  
 [5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-running-the-web-service-as-a-local-desktop-service)  
 [6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
 
@@ -189,10 +189,10 @@ symStd = a Mil-Std symbology enumeration: 0 for 2525Bch2, 1 for 2525C.
 ### 4.4.1	LINECOLOR / FILLCOLOR (FOR 3D & 2D)  
 lineColor and fillColor = are used to override the default affiliation colors. Example: “lineColor=0xFF0000”  
 
-#5 Running the Web Service as a local desktop service
+#5 Running the Web Service as a local desktop service  
 The local service mirrors the behavior of the web service.  But instead of calling "http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---", you'd call "http://127.0.0.1:6789/mil-sym-service/renderer/image/SFGPUCDM---M---".
 
-## 5.1 Starting the local service.  
+## 5.1 Starting the local service  
 The local service can be started with the following command:  
  "java -cp [location of jar files] sec.web.renderer.portable.PortableWrapper [args]"
 So assuming your’re starting in the folder with all the jars and java.exe is on the path, you could use:  
@@ -215,7 +215,7 @@ Usage like: java -cp [location of jar files] sec.web.renderer.portable.PortableW
 
 Or, if launching using the JNLP file, these values can be configured from within that file.  
 
-#6 Using the Rendering Libraries in an Application
+#6 Using the Rendering Libraries in an Application  
 You can reference "mil-sym-renderer-jar-with-dependencies.jar" to get all the classes in one jar file or you can reference them individually:  
 JavaRendererUtils-#.#.#.jar  
 JavaLineArray-#.#.#.jar  
@@ -226,7 +226,7 @@ mil-sym-renderer.jar
 
 A code sample is available [here](https://github.com/missioncommand/mil-sym-java/tree/master/samples).
 
-## 6.1 Configuration
+## 6.1 Configuration  
 [ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
 
 You can set them as follows:  
