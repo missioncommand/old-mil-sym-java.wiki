@@ -27,8 +27,8 @@ Updated			12/03/2018  - Updated broken links, made some small corrections.
 [4.2 Multiple Coordinate KML Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#42multiple-coordinate-kml-based-symbology)  
 [4.3 Required Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#43required-parameters-for-multipoint-symbology)  
 [4.4 Additional Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#44additional-parameters-for-multipoint-symbology)  
-[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide/_edit#5-running-the-web-service-as-a-local-desktop-service)  
-[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide/_edit#6-using-the-rendering-libraries-in-an-application)  
+[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-running-the-web-service-as-a-local-desktop-service)  
+[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
