@@ -64,8 +64,8 @@ The REST web service provided as part of the WAR file supports generation of PNG
 Once the WAR file has been placed on the web server, using the single point rendering REST service is as simple as calling a URL.  There are two formats that are supported by the service:   PNG images and KML.
 You can add modifiers via URL parameters.  When building the URL you must use the coded modifier names a described in the MIL-STD-2525 document (such as “T” or “T1”).
 
-    Sample URL for a KML request:
-    http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---
+    Sample URL for a KML request (generates a KML placemark):
+    http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---?id=1234&name=myKML&lon=44.5&lat=33.5&alt=1000 
     Sample URL for an image request:
     http://[server]/mil-sym-service/renderer/image/SFGPUCDM---M---
     Sample URL with some modifiers as parameters:
@@ -254,6 +254,43 @@ Other objects of interest are [MilStdAttributes](https://github.com/missioncomma
 
 ## 6.3 Rendering Multi Point Symbols
 Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+
+    	private void generateAmbushKML() {
+		try {
+            String modifiers = "";
+            //AMBUSH EXAMPLE
+            String symbolCode = "GHGPSLA-------X";//ambush
+            //var symbolCode = "GHGPGAA-------X"; //assembly area
+            String controlPoints = "66.26700036208742,30.62755038706961 66.27555681517738,30.64727776502703 66.25654247497746,30.64632704801704";
+            //String controlPoints = "66.26700036208742,30.62755038706961 66.27555681517738,30.64727776502703";
+        
+            String bbox = "66.25,30.60,66.28,30.65";
+            //var bbox = "-180.0,-90.0,180.0,90.0";
+            double scale = 50000.0;
+
+            int formatGeoJSON = 2;
+            int formatJSON = 1;
+            int formatKML = 0;
+            int pixelWidth = 800;
+            int pixelHeight = 600;
+
+            //change this to format JSON to see the different output.
+            int format = formatGeoJSON;
+            //var format = formatKML;
+
+			// Let's user choose between 2525Bch2 and 2525C.
+			int ms2525Bch2 = RendererSettings.Symbology_2525Bch2_USAS_13_14;// 0;
+			int ms2525C = RendererSettings.Symbology_2525C;// 1;
+			int symStd = ms2525C;
+
+            String kml = SECRenderer.getInstance().RenderMultiPointSymbol("ID","Name","Description", 
+                    symbolCode, controlPoints, "clampToGround",scale, bbox, modifiers,format,symStd);
+            
+            System.out.println(kml);
+		} catch (Exception exc) {
+			ErrorLogger.LogException("gui", "generateAmbushKML", exc);
+		}
+    }
 
 ## 6.4	THE SYMBOL DEFINITION TABLE
 The [SymbolDefTable object](https://github.com/missioncommand/mil-sym-js/blob/master/web/js/src/armyc2/c2sd/renderer/utilities/SymbolDefTable.js) will provide information about the tactical & METOC graphics that can be drawn.  (Appendix B in the MilStd 2525)
