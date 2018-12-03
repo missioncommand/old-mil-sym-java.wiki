@@ -8,6 +8,7 @@ Release	Date
 Initial Document	12/18/2012  
 Updated			02/24/2014  
 Updated			03/19/2014  - Added Section 5, Render library usage in an application.
+Updated			12/03/2018  - Updated broken links, made some small corrections.
 
 [1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#1overview)  
 [1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#11features)  
@@ -26,8 +27,8 @@ Updated			03/19/2014  - Added Section 5, Render library usage in an application.
 [4.2 MULTIPLE COORDINATE KML BASED SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#42multiple-coordinate-kml-based-symbology)  
 [4.3 REQUIRED PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#43required-parameters-for-multipoint-symbology)  
 [4.4 ADDITIONAL PARAMETERS FOR MULTIPOINT SYMBOLOGY](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#44additional-parameters-for-multipoint-symbology)  
-[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-running-the-web-service-as-a-local-desktop-service)  
-[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
+[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide/_edit#5-running-the-web-service-as-a-local-desktop-service)  
+[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide/_edit#6-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
@@ -189,8 +190,9 @@ symStd = a Mil-Std symbology enumeration: 0 for 2525Bch2, 1 for 2525C.
 ### 4.4.1	LINECOLOR / FILLCOLOR (FOR 3D & 2D)  
 lineColor and fillColor = are used to override the default affiliation colors. Example: “lineColor=0xFF0000”  
 
-#5 Running the Web Service as a local desktop service  
-The local service mirrors the behavior of the web service.  But instead of calling "http://[server]/mil-sym-service/renderer/kml/SFGPUCDM---M---", you'd call "http://127.0.0.1:6789/mil-sym-service/renderer/image/SFGPUCDM---M---".
+# 5 Running the Web Service as a local desktop service   
+
+The local service mirrors the behavior of the web service.  But instead of calling "http://[server]/mil-sym-service/renderer/image/SFGPUCDM---M---", you'd call "http://127.0.0.1:6789/mil-sym-service/renderer/image/SFGPUCDM---M---".
 
 ## 5.1 Starting the local service  
 The local service can be started with the following command:  
@@ -198,7 +200,6 @@ The local service can be started with the following command:
 So assuming your’re starting in the folder with all the jars and java.exe is on the path, you could use:  
 “java -cp * sec.web.renderer.portable.PortableWrapper -spport:6789 -mpport:6790”  
 
-It can also be started using the included JNLP file.  
 
 ## 5.2 Arguments  
 
@@ -206,23 +207,23 @@ It can also be started using the included JNLP file.
         -symstd         specifies which symbology standard to assume. (default "2525B")  
         -spon           starts the single point service. (default true)  
         -spport         desired port for the single point service. (default 6789)  
-        -spbacklog      desired backlog for the single point service.  (default0, lets system decide)  
+        -spbacklog      desired backlog for the single point service.  (default 0, lets system decide)  
         -mpon           starts the multi point service. (default true)  
         -mpport         desired port for the multi point service. (default 6790)  
-        -mpbacklog      desired backlog for the single point service.  (default0, lets system decide)  
+        -mpbacklog      desired backlog for the single point service.  (default 0, lets system decide)  
 
 Usage like: java -cp [location of jar files] sec.web.renderer.portable.PortableWrapper -spport:#### -spbacklog:### -mpport:#### -mpbacklog:### -symstd:2525C  
 
 Or, if launching using the JNLP file, these values can be configured from within that file.  
 
-#6 Using the Rendering Libraries in an Application  
+# 6 Using the Rendering Libraries in an Application  
 You can reference "mil-sym-renderer-jar-with-dependencies.jar" to get all the classes in one jar file or you can reference them individually:  
 JavaRendererUtils-#.#.#.jar  
 JavaLineArray-#.#.#.jar  
 JavaRendererServer-#.#.#.jar  
 JavaRenderer-#.#.#.jar  
 RendererPluginInterface-#.#.#.jar  
-mil-sym-renderer.jar  
+mil-sym-renderer-#.#.#.jar  
 
 A code sample is available [here](https://github.com/missioncommand/mil-sym-java/tree/master/samples).
 
