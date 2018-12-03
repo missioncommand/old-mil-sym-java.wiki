@@ -7,7 +7,7 @@ Revision History
 Release	Date  
 Initial Document	12/18/2012  
 Updated			02/24/2014  
-Updated			03/19/2014  - Added Section 5, Render library usage in an application.
+Updated			03/19/2014  - Added Section 5, Render library usage in an application.  
 Updated			12/03/2018  - Updated broken links, made some small corrections.
 
 [1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#1overview)  
