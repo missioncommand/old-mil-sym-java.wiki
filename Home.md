@@ -1,11 +1,7 @@
 [Google Group Discussion Forum](https://groups.google.com/forum/#!forum/mission-command-milstd-renderer)
 
 [Developer's Guide](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide)  
-
-[Multipoint Sample](http://mil-sym-service.spinelli.cloudbees.net/multiPoints.html)  -service discontinued  
-
-[Singlepoint Sample](http://mil-sym-service.spinelli.cloudbees.net/singlePoints.html)  -service discontinued  
-  
+ 
 
 
 mil-sym-java
