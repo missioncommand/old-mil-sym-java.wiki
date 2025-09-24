@@ -10,25 +10,25 @@ Updated			02/24/2014
 Updated			03/19/2014  - Added Section 5, Render library usage in an application.  
 Updated			12/03/2018  - Updated broken links, made some small corrections.
 
-[1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#1overview)  
-[1.1 Features](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#11features)  
-[1.2 System Requirements](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#12system-requirements)  
-[2 Setting up the Mil Symbology Web Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#2setting-up-the-mil-symbology-web-application)  
-[2.1 What is Included in the Mil-Symbology-Renderer.war FILE](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#21whats-included-in-the-mil-symbology-rendererwar-file)  
-[2.2 Deploying the Mil Symbology Renderer Service on Tomcat](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#22deploying-the-mil-symbology-renderer-service-on-tomcat)  
-[3 Using the Rest Service for Requesting Icons](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#3using-the-rest-service-for-requesting-icons)  
-[3.1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#31overview)  
-[3.2 Single Coordinate Icon Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#32single-coordinate-icon-based-symbology)  
-[3.3 Additional Parameters for IMAGES](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#33additional-parameters-for-images)  
-[3.4 Additional Parameters for KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#34additional-parameters-for-kml)  
-[3.5 Getting Extent information for Single Point Images](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#35getting-extent-information-for-single-point-images)  
-[4 Using the Rest Service for Generating Multipoint Symbology KML](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#4using-the-rest-service-for-generating-multipoint-symbology-kml)  
-[4.1 Overview](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#41overview)  
-[4.2 Multiple Coordinate KML Based Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#42multiple-coordinate-kml-based-symbology)  
-[4.3 Required Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#43required-parameters-for-multipoint-symbology)  
-[4.4 Additional Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#44additional-parameters-for-multipoint-symbology)  
-[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#5-running-the-web-service-as-a-local-desktop-service)  
-[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
+[1 Overview](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#1overview)  
+[1.1 Features](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#11features)  
+[1.2 System Requirements](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#12system-requirements)  
+[2 Setting up the Mil Symbology Web Application](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#2setting-up-the-mil-symbology-web-application)  
+[2.1 What is Included in the Mil-Symbology-Renderer.war FILE](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#21whats-included-in-the-mil-symbology-rendererwar-file)  
+[2.2 Deploying the Mil Symbology Renderer Service on Tomcat](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#22deploying-the-mil-symbology-renderer-service-on-tomcat)  
+[3 Using the Rest Service for Requesting Icons](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#3using-the-rest-service-for-requesting-icons)  
+[3.1 Overview](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#31overview)  
+[3.2 Single Coordinate Icon Based Symbology](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#32single-coordinate-icon-based-symbology)  
+[3.3 Additional Parameters for IMAGES](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#33additional-parameters-for-images)  
+[3.4 Additional Parameters for KML](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#34additional-parameters-for-kml)  
+[3.5 Getting Extent information for Single Point Images](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#35getting-extent-information-for-single-point-images)  
+[4 Using the Rest Service for Generating Multipoint Symbology KML](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#4using-the-rest-service-for-generating-multipoint-symbology-kml)  
+[4.1 Overview](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#41overview)  
+[4.2 Multiple Coordinate KML Based Symbology](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#42multiple-coordinate-kml-based-symbology)  
+[4.3 Required Parameters for Multipoint Symbology](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#43required-parameters-for-multipoint-symbology)  
+[4.4 Additional Parameters for Multipoint Symbology](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#44additional-parameters-for-multipoint-symbology)  
+[5 Running the Web Service as a local desktop service](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#5-running-the-web-service-as-a-local-desktop-service)  
+[6 Using the Rendering Libraries in an Application](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide#6-using-the-rendering-libraries-in-an-application)  
 
 # 1	OVERVIEW #
 
@@ -225,17 +225,17 @@ JavaRenderer-#.#.#.jar
 RendererPluginInterface-#.#.#.jar  
 mil-sym-renderer-#.#.#.jar  
 
-A code sample is available [here](https://github.com/missioncommand/mil-sym-java/tree/master/samples).
+A code sample is available [here](https://github.com/missioncommand/old-mil-sym-java/tree/master/samples).
 
 ## 6.1 Configuration  
-[ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
+[ArmyC2.C2SD.Utilties.RendererSettings](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/RendererSettings.java) is home to most of your rendering options.
 
 You can set them as follows:  
     RendererSettings.getInstance().setSymbologyStandard(RendererSettings.Symbology_2525C);  
     RendererSettings.getInstance().setTextOutlineWidth(1);  
 
 ## 6.2 Rendering Single Point Images
-Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L211) and [DrawTG()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L265) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L211) and [DrawTG()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L265) in the [sample code](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
     SECRenderer sr = sec.web.renderer.SECRenderer.getInstance();  
     String symbolID = "SFGP-----------";
@@ -247,13 +247,13 @@ Below is a usage snippet.  Refer to [DrawUnit()](https://github.com/missioncomma
     PNGInfo pi = sr.getMilStdSymbolImage(symolID, params);  
     
 
-Once you have a [PNGInfo](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/utilities/PNGInfo.java) object, you can get the BufferedImage object, save the image to a file, get a squared version of the image (good for icons or tree nodes) and get the point of the image that should be the anchor when placing it on a map.
+Once you have a [PNGInfo](https://github.com/missioncommand/old-mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/utilities/PNGInfo.java) object, you can get the BufferedImage object, save the image to a file, get a squared version of the image (good for icons or tree nodes) and get the point of the image that should be the anchor when placing it on a map.
 
-Other objects of interest are [MilStdAttributes](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/MilStdAttributes.java), [ModifiersUnits](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), [ModifiersTG](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), and [SECRenderer](https://github.com/missioncommand/mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/SECRenderer.java).  
+Other objects of interest are [MilStdAttributes](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/MilStdAttributes.java), [ModifiersUnits](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), [ModifiersTG](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/ModifiersTG.java), and [SECRenderer](https://github.com/missioncommand/old-mil-sym-java/blob/master/renderer/mil-sym-renderer/src/main/java/sec/web/renderer/SECRenderer.java).  
 
 
 ## 6.3 Rendering Multi Point Symbols
-Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
+Refer to [generateAmbushKML()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L304) and [generateSectorRangeFanKML()](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java#L377) in the [sample code](https://github.com/missioncommand/old-mil-sym-java/blob/master/samples/rendering-sample-1/src/main/java/sec/web/renderer/samples/Gui.java) for more detail.  
 
     	private void generateAmbushKML() {
 		try {
@@ -293,7 +293,7 @@ Refer to [generateAmbushKML()](https://github.com/missioncommand/mil-sym-java/bl
     }
 
 ## 6.4	THE SYMBOL DEFINITION TABLE
-The [SymbolDefTable object](https://github.com/missioncommand/mil-sym-js/blob/master/web/js/src/armyc2/c2sd/renderer/utilities/SymbolDefTable.js) will provide information about the tactical & METOC graphics that can be drawn.  (Appendix B in the MilStd 2525)
+The [SymbolDefTable object](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/SymbolDefTable.java) will provide information about the tactical & METOC graphics that can be drawn.  (Appendix B in the MilStd 2525)
  
 ### 6.4.1	HASSYMBOLDEF
 armyc2.c2sd.renderer.utilities.SymbolDefTable.getInsatnce().getSymbolDef(symbolID, symStd)
@@ -325,4 +325,4 @@ maxPoints – the max # of points the symbol can have.  Assume any value over 10
 modifiers – a string like “T.T1.W.” which shows which modifiers the symbol can have.  
 
 ##### 6.4.2.2.5	DRAWCATEGORY
-drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in [SymbolDef.java](https://github.com/missioncommand/mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/SymbolDef.java#L34).  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
+drawCategory – an integer representing the type of symbol that is being drawn.  These constants can be found in [SymbolDef.java](https://github.com/missioncommand/old-mil-sym-java/blob/master/core/JavaRendererUtils/src/main/java/ArmyC2/C2SD/Utilities/SymbolDef.java#L34).  Based on these constants, you’ll know what symbols have required modifiers.  For instance, DRAW_CATEGORY_TWO_POINT_RECT_PARAMETERED_AUTOSHAPE: 20, is a symbol that requires one AM value.  These requirements are described in SymbolDefTable.js as well.
