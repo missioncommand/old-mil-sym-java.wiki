@@ -1,5 +1,3 @@
-[Google Group Discussion Forum](https://groups.google.com/forum/#!forum/mission-command-milstd-renderer)
-
 [Developer's Guide](https://github.com/missioncommand/old-mil-sym-java/wiki/Developer%27s-Guide)  
  
 
